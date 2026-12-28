@@ -5,7 +5,7 @@
  "scope": "./",
  "display": "fullscreen",
  "orientation": "landscape",
- "background_color": "#050816",
+ "background_color": "#000000",
  "theme_color": "#050816",
  "lang": "ms",
  "icons": [
